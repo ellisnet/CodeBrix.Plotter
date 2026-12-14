@@ -9,11 +9,11 @@
   <ItemGroup>
     <PackageReference Include="Microsoft.Extensions.Hosting" Version="10.0.12" />
     <PackageReference Include="Microsoft.Extensions.Logging.Console" Version="10.0.12" />
-    <PackageReference Include="CodeBrix.Platform.ApacheLicenseForever" Version="1.0.243.226" />
+    <PackageReference Include="CodeBrix.Platform.ApacheLicenseForever" Version="1.0.291.1177" />
     <PackageReference Include="CodeBrix.Platform.Fonts.Roboto.OflLicenseForever" Version="1.0.248.1219" />
     <!-- The chart control. It brings the CodeBrix.Plotter engine in with it, so
          nothing in this sample references the Plotter package directly. -->
-    <PackageReference Include="CodeBrix.Platform.PlotterView.ApacheLicenseForever" Version="1.0.243.226" />
+    <PackageReference Include="CodeBrix.Platform.PlotterView.ApacheLicenseForever" Version="1.0.291.1177" />
     <!-- CodeBrix.Platform is hard-locked to this HarfBuzzSharp build. The plotting engine's
          SkiaSharp.HarfBuzz dependency would otherwise resolve the lower 14.2.1, which the
          platform build rejects (UNOB0003). The heads get the pin from their runtime package;
